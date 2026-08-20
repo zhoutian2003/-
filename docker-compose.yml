@@ -1,3 +1,5 @@
+name: warehouse-management-system
+
 services:
   mysql:
     image: mysql:8.0
