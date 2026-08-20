@@ -1,0 +1,91 @@
+:root {
+  --color-primary: #3370ff;
+  --color-primary-hover: #245bdb;
+  --color-primary-soft: #e8f0ff;
+  --color-danger: #d92d20;
+  --color-danger-hover: #b42318;
+  --color-success: #12b76a;
+  --color-success-soft: #e8f8ef;
+  --color-warning-soft: #fff4e8;
+  --color-page: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8f9fb;
+  --color-border: #dee0e3;
+  --color-border-soft: #eff0f1;
+  --color-text: #1f2329;
+  --color-text-secondary: #646a73;
+  --color-text-tertiary: #8f959e;
+  --radius-panel: 8px;
+  --radius-control: 6px;
+  --shadow-float: 0 12px 32px rgb(31 35 41 / 10%);
+  --shadow-card: 0 1px 2px rgb(31 35 41 / 5%);
+  font-family:
+    "Microsoft YaHei",
+    "PingFang SC",
+    "Segoe UI",
+    Arial,
+    system-ui,
+    -apple-system,
+    sans-serif;
+  color: #1f2933;
+  background: #eef1f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #eef1f5;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+.secondaryButton {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #1f5f99;
+  border-radius: 3px;
+  background: #1f6fb2;
+  color: #ffffff;
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover,
+.secondaryButton:hover {
+  background: #185c95;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+
+.dangerButton {
+  border-color: #a61b1b;
+  background: #b42318;
+}
+
+.dangerButton:hover {
+  background: #941913;
+}
