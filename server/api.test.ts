@@ -5142,9 +5142,7 @@ function testDatabaseConfig(): DatabaseConfig {
   const overrides: Partial<DatabaseConfig> = {
     database: `warehouse_demo_test_${suffix}`,
     password:
-      process.env.MYSQL_TEST_PASSWORD ??
-      process.env.MYSQL_PASSWORD ??
-      "123456",
+      process.env.MYSQL_TEST_PASSWORD ?? process.env.MYSQL_PASSWORD ?? "123456",
   };
 
   if (process.env.MYSQL_TEST_HOST ?? process.env.MYSQL_HOST) {
